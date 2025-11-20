@@ -1,0 +1,277 @@
+/* App.css (Base styles and utilities) */
+
+:root {
+    --udemy-black: #1c1d1f;
+    --udemy-purple: #a435f0;
+    --udemy-gray: #6a6f73;
+    --border-color: #d1d7dc;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif; /* Use a standard font like Arial */
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+}
+
+/* --- Header Styling --- */
+.main-header {
+    border-bottom: 1px solid var(--border-color);
+    padding: 10px 0;
+    background-color: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1340px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--udemy-purple);
+    text-decoration: none;
+    margin-right: 15px;
+}
+
+.search-bar input {
+    padding: 10px 15px 10px 40px;
+    border: 1px solid var(--udemy-black);
+    border-radius: 9999px;
+    width: 400px;
+    background-image: url('D:\Andreww\Engineering\CESS\Fall 25\Internet Programming\Labs\LabUdemyTask\udemy-clone\public\search-icon.svg'); /* FIXED: Removed the '.' */
+    background-size: 18px 18px;
+    background-position: 15px center;
+    background-repeat: no-repeat;
+}
+
+.nav-links a {
+    margin-left: 15px;
+    color: var(--udemy-black);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.btn {
+    padding: 10px 15px;
+    font-weight: 700;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 14px;
+    margin-left: 10px;
+}
+
+.login-btn {
+    background-color: transparent;
+    border: 1px solid var(--udemy-black);
+    color: var(--udemy-black);
+}
+
+.signup-btn {
+    background-color: var(--udemy-black);
+    border: 1px solid var(--udemy-black);
+    color: #fff;
+}
+
+/* --- Hero Section Styling --- */
+.hero-section {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.hero-image-container {
+    height: 400px;
+    width: 100%;
+    background-color: #f7f9fa; /* Simulate a background */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-box {
+    position: absolute;
+    top: 20%;
+    left: 10%;
+    max-width: 400px;
+    background-color: #fff;
+    padding: 24px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.08), 0 4px 12px rgba(0,0,0,.08);
+}
+
+.hero-box h1 {
+    font-size: 32px;
+    margin-bottom: 8px;
+    color: var(--udemy-black);
+}
+
+.hero-box p {
+    font-size: 18px;
+    line-height: 1.4;
+    color: var(--udemy-black);
+}
+
+.search-box-mobile {
+    display: none; /* Hide on desktop, show on mobile */
+}
+
+/* --- Categories/Featured Courses Section Styling --- */
+.categories-section {
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.categories-section h2 {
+    font-size: 24px;
+    margin-bottom: 8px;
+}
+
+.category-tabs a {
+    text-decoration: none;
+    color: var(--udemy-gray);
+    font-weight: 700;
+    margin-right: 20px;
+    font-size: 16px;
+    padding-bottom: 5px;
+    transition: color 0.2s, border-bottom 0.2s;
+}
+
+.category-tabs a:hover {
+    color: var(--udemy-black);
+}
+
+.category-tabs a.active {
+    color: var(--udemy-black);
+    border-bottom: 2px solid var(--udemy-black);
+}
+
+/* --- Trusted Companies Section Styling --- */
+.trusted-companies-section {
+    background-color: #f7f9fa;
+    padding: 24px 0;
+    text-align: center;
+}
+
+.trusted-companies-section h3 {
+    font-size: 16px;
+    color: var(--udemy-gray);
+    margin-bottom: 10px;
+}
+
+.company-logos {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 20px;
+}
+
+.company-logo-item {
+    font-size: 30px; /* To make the placeholder visible */
+    font-weight: bold;
+    color: var(--udemy-black);
+}
+
+/* Add these styles to your App.css */
+
+.featured-courses-section {
+    padding-top: 24px;
+}
+
+.featured-description {
+    margin-bottom: 24px;
+    max-width: 900px;
+}
+
+.featured-btn {
+    background-color: transparent;
+    border: 1px solid var(--udemy-black);
+    color: var(--udemy-black);
+    font-size: 16px;
+    padding: 12px 16px;
+    margin-bottom: 32px;
+}
+
+.course-grid {
+    display: flex;
+    gap: 16px; /* Spacing between cards */
+    overflow-x: auto; /* Allows horizontal scrolling if many courses */
+    padding-bottom: 16px;
+}
+
+.course-card {
+    flex: 0 0 240px; /* Card width: fixed width, no growing or shrinking */
+    max-width: 240px;
+    cursor: pointer;
+}
+
+.course-image-container {
+    background-color: #eee;
+    height: 140px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.course-title {
+    font-size: 16px;
+    line-height: 1.2;
+    color: var(--udemy-black);
+    margin-bottom: 4px;
+    font-weight: 700;
+}
+
+.course-instructor {
+    font-size: 12px;
+    color: var(--udemy-gray);
+    margin-bottom: 4px;
+}
+
+.course-rating {
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.rating-value {
+    color: #b4690e; /* Udemy gold/orange color */
+    font-weight: 700;
+}
+
+.rating-stars {
+    color: #e59819;
+}
+
+.review-count {
+    color: var(--udemy-gray);
+    font-size: 12px;
+}
+
+.course-price {
+    font-size: 16px;
+    font-weight: 700;
+    margin-top: 4px;
+}
+
+.badge {
+    background-color: #eceb98;
+    color: var(--udemy-black);
+    padding: 4px 8px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-top: 4px;
+    display: inline-block;
+}
